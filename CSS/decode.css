@@ -1,0 +1,164 @@
+:root {
+    --bg-main: #121214;
+    --surface-card: #1a1a1e;
+    --primary: #e11d48;
+    --primary-hover: #be123c;
+    --accent-blue: #0284c7;
+    --text-primary: #ffffff;
+    --text-muted: #a1a1aa;
+    --border: #27272a;
+    --input-bg: #09090b;
+}
+
+
+.result-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Header Vehicle Banner */
+.summary-banner {
+    background-color: var(--surface-card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--primary);
+    padding: 24px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.summary-banner.error-banner {
+    border-left-color: #e11d48;
+}
+
+.vehicle-title {
+    font-size: 1.8rem;
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--text-primary);
+}
+
+.vin-badge {
+    font-family: monospace, monospace;
+    background: var(--input-bg);
+    border: 1px solid var(--border);
+    padding: 6px 12px;
+    border-radius: 6px;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    display: inline-block;
+    margin-top: 6px;
+}
+
+/* Specifications Responsive Grid */
+.spec-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.spec-card {
+    background: var(--surface-card);
+    border: 1px solid var(--border);
+    padding: 20px;
+    border-radius: 8px;
+    transition: border-color 0.2s ease;
+}
+
+.spec-card:hover {
+    border-color: var(--primary);
+}
+
+.spec-card-full {
+    grid-column: 1 / -1;
+}
+
+.spec-label {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.spec-value {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.spec-value-highlight {
+    color: #4ade80;
+}
+
+.spec-value-text {
+    font-size: 0.95rem;
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+/* Action Buttons Navigation Bar */
+.actions-row {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+    flex-wrap: wrap;
+}
+
+.btn-secondary {
+    background: var(--input-bg);
+    border: 1px solid var(--border);
+    color: var(--text-primary);
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus-visible {
+    border-color: var(--primary);
+    background: var(--surface-card);
+    outline: none;
+}
+
+/* Utility Helpers */
+.text-muted {
+    color: var(--text-muted);
+}
+
+.spec-value-highlight {
+    color: #4ade80;
+}
+
+.spec-card-full {
+    grid-column: 1 / -1;
+}
+
+.spec-value-text {
+    font-size: 0.95rem;
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+.error-banner {
+    border-left-color: #e11d48;
+}
+
+.text-muted {
+    color: var(--text-muted);
+}

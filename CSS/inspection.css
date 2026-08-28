@@ -1,0 +1,132 @@
+:root {
+    --bg-main: #121214;
+    --surface-card: #1a1a1e;
+    --primary: #e11d48;
+    --primary-hover: #be123c;
+    --accent-blue: #0284c7;
+    --text-primary: #ffffff;
+    --text-muted: #a1a1aa;
+    --border: #27272a;
+    --input-bg: #09090b;
+}
+
+
+.inspection-container {
+    max-width: 900px;
+    margin: 40px;
+    padding: 0 20px;
+}
+
+.inspection-header {
+    background: var(--surface-card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--primary);
+    padding: 24px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.inspection-title {
+    font-size: 1.6rem;
+    font-weight: 800;
+}
+
+.inspection-subtitle {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+.checklist-group {
+    background: var(--surface-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.group-title {
+    font-size: 1.1rem;
+    color: var(--accent-blue);
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+}
+
+.check-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.check-item:last-child {
+    border-bottom: none;
+}
+
+.check-label {
+    color: var(--text-primary);
+    font-size: 0.95rem;
+}
+
+.status-options {
+    display: flex;
+    gap: 12px;
+}
+
+.radio-label {
+    font-size: 0.9rem;
+    cursor: pointer;
+    color: var(--text-muted);
+}
+
+.radio-label input[type="radio"] {
+    accent-color: var(--primary);
+    cursor: pointer;
+}
+
+/* Print View Formatting */
+@media print {
+    header, 
+    .btn-submit, 
+    .actions-row,
+    .quick-tools {
+        display: none !important;
+    }
+
+    body {
+        background: #ffffff !important;
+        color: #000000 !important;
+    }
+
+    .inspection-container {
+        margin: 0;
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .checklist-group, 
+    .inspection-header {
+        border: 1px solid #cccccc !important;
+        background: #ffffff !important;
+        color: #000000 !important;
+        box-shadow: none !important;
+    }
+
+    .check-label, 
+    .group-title, 
+    .inspection-title, 
+    .radio-label {
+        color: #000000 !important;
+    }
+
+    .check-item {
+        border-bottom: 1px solid #eeeeee !important;
+    }
+}
